@@ -39,15 +39,12 @@ To develop a simple and interactive task management application that helps users
 ## 7. Output Screenshots
 
 ### Task List Interface
-![To-Do List Interface](screenshots/tasks-list.png)
+<img width="268" height="166" alt="image" src="https://github.com/user-attachments/assets/2a417b09-8080-4e8d-aa10-6b6659177dbb" />
 
 ### Completed Tasks
-![Completed Tasks](screenshots/completed-tasks.png)
+<img width="311" height="317" alt="image" src="https://github.com/user-attachments/assets/ebf1d2ca-e06f-4421-853d-f539c7105824" />
 
-## 8. Project Outcome
-Successfully developed an interactive To-Do List application that allows users to manage daily tasks and track their completion status.
-
-## 9. Skills Gained
+## 8. Skills Gained
 - HTML and CSS development.
 - JavaScript functions.
 - DOM manipulation.
