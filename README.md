@@ -120,7 +120,7 @@ Through this internship at InternPe, I gained practical experience in:
 The Web Development Internship at InternPe provided an opportunity to apply my theoretical knowledge through practical projects. Completing these four tasks helped me strengthen my frontend development fundamentals and gain hands-on experience in building interactive web applications.
 
 ## 8. Author
-**Layasree**
+**Peddanolla Layasree**
 
 B.Tech Student | Aspiring Software Developer
 
