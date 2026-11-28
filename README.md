@@ -31,7 +31,7 @@ Developed a web-based calculator that performs basic arithmetic operations.
 
 **Technologies:** HTML, CSS, JavaScript.
 
-[View Task 1 – Calculator](./Task-1-calculator/)
+[[View Task 1 – Calculator](https://github.com/Layasree-ammulu/Web-Development-Internship/tree/main/Web_Development_Internship/Task%201%20(calculator))]
 
 ### Task 2: Blossomia – E-Commerce Website
 Developed a flower and plant-themed multi-page e-commerce website with product listings and shopping cart functionality.
@@ -46,7 +46,7 @@ Developed a flower and plant-themed multi-page e-commerce website with product l
 
 **Technologies:** HTML, CSS, JavaScript.
 
-[View Task 2 – E-Commerce Website](./Task-2-E-Commerce-Website/)
+[[View Task 2 – E-Commerce Website](https://github.com/Layasree-ammulu/Web-Development-Internship/tree/main/Web_Development_Internship/Task%202%20(e-commerce))]
 
 ### Task 3: Connect Four Game
 Developed an interactive two-player Connect Four game where players aim to connect four discs of the same color.
@@ -60,7 +60,7 @@ Developed an interactive two-player Connect Four game where players aim to conne
 
 **Technologies:** HTML, CSS, JavaScript.
 
-[View Task 3 – Connect Four Game](./Task-3-Connect-Four-Game/)
+[[View Task 3 – Connect Four Game](https://github.com/Layasree-ammulu/Web-Development-Internship/tree/main/Web_Development_Internship/Task%203%20(game))]
 
 ### Task 4: To-Do List Application
 Developed a task management application that helps users organize and manage their daily activities.
@@ -74,7 +74,7 @@ Developed a task management application that helps users organize and manage the
 
 **Technologies:** HTML, CSS, JavaScript.
 
-[View Task 4 – To-Do List](./Task-4-To-Do-List/)
+[[View Task 4 – To-Do List](https://github.com/Layasree-ammulu/Web-Development-Internship/tree/main/Web_Development_Internship/Task%204%20(to-do-list))]
 
 ## 5. Repository Structure
 
@@ -83,27 +83,23 @@ Web-Development-Internship/
 │
 ├── Task-1-Calculator/
 │   ├── calculator.html
-│   ├── screenshots/
 │   └── README.md
 │
 ├── Task-2-E-Commerce-Website/
 │   ├── project files
 │   ├── images/
-│   ├── screenshots/
 │   └── README.md
 │
 ├── Task-3-Connect-Four-Game/
 │   ├── index.html
 │   ├── script.js
 │   ├── style.css
-│   ├── screenshots/
 │   └── README.md
 │
 ├── Task-4-To-Do-List/
 │   ├── index.html
 │   ├── script.js
 │   ├── style.css
-│   ├── screenshots/
 │   └── README.md
 │
 └── README.md
