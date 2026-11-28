@@ -45,18 +45,15 @@ To develop a multi-page e-commerce website with an attractive user interface and
 ## 7. Output Screenshots
 
 ### Home Page
-![Blossomia Home Page](screenshots/home-page.png)
+<img width="953" height="422" alt="image" src="https://github.com/user-attachments/assets/66afdbdd-585c-4275-aa32-46a9db1fd4d0" />
 
 ### Products Page
-![Blossomia Products Page](screenshots/products-page.png)
+<img width="945" height="434" alt="image" src="https://github.com/user-attachments/assets/e4fcba9f-8a35-4151-9bb1-98bac97f12a0" />
 
 ### Shopping Cart
-![Blossomia Shopping Cart](screenshots/cart-page.png)
+<img width="944" height="403" alt="image" src="https://github.com/user-attachments/assets/af0fe9e2-4a68-4fd8-b094-10a12a2b27b3" />
 
-## 8. Project Outcome
-Developed a multi-page flower and plant-themed e-commerce website with product listings and basic shopping cart management functionality.
-
-## 9. Skills Gained
+## 8. Skills Gained
 - Designing multi-page websites.
 - HTML and CSS development.
 - JavaScript DOM manipulation.
