@@ -44,10 +44,10 @@ A player wins by connecting four discs in any one of these directions:
 ## 8. Output Screenshots
 
 ### Game Board
-![Connect Four Game Board](screenshots/game-start.png)
+<img width="434" height="418" alt="image" src="https://github.com/user-attachments/assets/66c873ae-2068-433a-b6f2-1c8f9f570203" />
 
 ### Winning Result
-![Connect Four Winning Result](screenshots/game-result.png)
+<img width="431" height="417" alt="image" src="https://github.com/user-attachments/assets/9edb1bb2-78a6-4ecf-abcd-57627b9cf46d" />
 
 ## 9. Project Outcome
 Successfully developed an interactive Connect Four game with two-player functionality and automatic winner detection.
