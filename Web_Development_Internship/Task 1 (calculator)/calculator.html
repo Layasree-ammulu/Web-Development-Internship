@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stylish Calculator</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #c0d3dc;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .calculator {
+      width: 320px;
+      padding: 20px;
+      background-color: #2f3c4f;
+      border: 2px solid #00d8d6;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0, 216, 214, 0.3);
+    }
+
+   #display {
+  width: 90%;
+  height: 60px;
+  font-size: 32px;
+  color: white;
+  background-color: transparent;
+  border: 2px solid #00d8d6;
+  border-radius: 10px;
+  text-align: right;
+  padding: 10px;
+  margin-bottom: 20px;
+
+  overflow-x: auto;        /* Allow horizontal scrolling */
+  white-space: nowrap;     /* Prevent wrapping to next line */
+  direction: ltr;          /* Left to right direction */
+}
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    button {
+      height: 60px;
+      font-size: 20px;
+      border: none;
+      border-radius: 15px;
+      background-color: #3a4a5e;
+      color: white;
+      box-shadow: inset -2px -2px 4px rgba(255,255,255,0.05),
+                  inset 2px 2px 4px rgba(0,0,0,0.3);
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:active {
+      box-shadow: inset 2px 2px 4px rgba(255,255,255,0.05),
+                  inset -2px -2px 4px rgba(0,0,0,0.3);
+      transform: scale(0.98);
+    }
+
+    .operator {
+      color: #00f7e3;
+    }
+
+    .equal {
+      background-color: #00f7e3;
+      color: #2f3c4f;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <input type="text" id="display" readonly />
+
+    <div class="buttons">
+      <button onclick="clearDisplay()" class="operator">C</button>
+      <button onclick="appendToDisplay('%')" class="operator">%</button>
+      <button onclick="backspace()" class="operator">⌫</button>
+      <button onclick="appendToDisplay('/')" class="operator">/</button>
+
+      <button onclick="appendToDisplay('7')">7</button>
+      <button onclick="appendToDisplay('8')">8</button>
+      <button onclick="appendToDisplay('9')">9</button>
+      <button onclick="appendToDisplay('*')" class="operator">×</button>
+
+      <button onclick="appendToDisplay('4')">4</button>
+      <button onclick="appendToDisplay('5')">5</button>
+      <button onclick="appendToDisplay('6')">6</button>
+      <button onclick="appendToDisplay('-')" class="operator">−</button>
+
+      <button onclick="appendToDisplay('1')">1</button>
+      <button onclick="appendToDisplay('2')">2</button>
+      <button onclick="appendToDisplay('3')">3</button>
+      <button onclick="appendToDisplay('+')" class="operator">+</button>
+
+      <button onclick="appendToDisplay('00')">00</button>
+      <button onclick="appendToDisplay('0')">0</button>
+      <button onclick="appendToDisplay('.')">.</button>
+      <button onclick="calculate()" class="equal">=</button>
+    </div>
+  </div>
+
+  <script>
+   function appendToDisplay(value) {
+  const display = document.getElementById("display");
+  display.value += value;
+  display.scrollLeft = display.scrollWidth;  // Scroll to the right end
+}
+
+    function clearDisplay() {
+      document.getElementById("display").value = "";
+    }
+
+    function calculate() {
+      try {
+        const result = eval(document.getElementById("display").value);
+        document.getElementById("display").value = result;
+      } catch {
+        alert("Invalid Expression");
+      }
+    }
+
+    function backspace() {
+      let display = document.getElementById("display").value;
+      document.getElementById("display").value = display.slice(0, -1);
+    }
+  </script>
+</body>
+</html>
