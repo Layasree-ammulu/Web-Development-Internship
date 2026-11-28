@@ -33,7 +33,8 @@ To design and develop a user-friendly calculator with a stylish interface and fu
 ## 7. Output Screenshots
 
 ### Calculator Interface
-![Calculator Output](screenshots/calculator-output.png)
+
+<img width="293" height="401" alt="image" src="https://github.com/user-attachments/assets/956e97d9-d282-4e20-8d0c-dbea49edd1c0" />
 
 ## 8. Project Outcome
 Developed a functional calculator that performs basic arithmetic operations through an interactive web interface.
